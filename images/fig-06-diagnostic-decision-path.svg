@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Diagnostic decision path</title>
+  <desc>A flow of questions. First: does the file parse? If no, fix the JSON syntax. If yes: are the context and types correct? If no, fix the context or types. If yes: is the signature valid? If no, check the key and securing mechanism. If yes: are the dates and status acceptable? If no, the credential is not yet valid, expired or revoked. If yes, check the receiving tool.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="30" y="30" width="170" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="115" y="66" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">1 File parses?</text>
+  <rect x="230" y="30" width="170" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="315" y="58" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">2 Context and</text>
+  <text x="315" y="76" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">types correct?</text>
+  <rect x="430" y="30" width="170" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="515" y="66" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">3 Signature valid?</text>
+  <rect x="630" y="30" width="150" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="705" y="58" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">4 Dates and</text>
+  <text x="705" y="76" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">status fine?</text>
+  <path d="M200 60 L226 60" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M218 54 L228 60 L218 66" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M400 60 L426 60" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M418 54 L428 60 L418 66" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M600 60 L626 60" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M618 54 L628 60 L618 66" stroke="#02375B" stroke-width="2" fill="none"/>
+  <text x="213" y="50" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">yes</text>
+  <text x="413" y="50" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">yes</text>
+  <text x="613" y="50" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">yes</text>
+  <rect x="30" y="170" width="170" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="115" y="200" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">If no: fix JSON</text>
+  <text x="115" y="220" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">syntax</text>
+  <rect x="230" y="170" width="170" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="315" y="200" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">If no: fix context</text>
+  <text x="315" y="220" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">or type names</text>
+  <rect x="430" y="170" width="170" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="515" y="200" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">If no: check key</text>
+  <text x="515" y="220" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">and securing style</text>
+  <rect x="630" y="170" width="150" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="705" y="200" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">If no: not yet valid,</text>
+  <text x="705" y="220" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">expired or revoked</text>
+  <path d="M115 90 L115 168 M315 90 L315 168 M515 90 L515 168 M705 90 L705 168" stroke="#02375B" stroke-width="2" fill="none"/>
+  <rect x="230" y="320" width="340" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="350" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">If all four pass and a problem remains:</text>
+  <text x="400" y="372" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">check the receiving tool</text>
+</svg>

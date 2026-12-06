@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Verification and conformance compared</title>
+  <desc>Two columns. The left column, verification, asks whether a credential can be trusted now and lists signature, issuer key, dates and status. The right column, conformance, asks whether a file or tool follows the specification and lists structure, required fields and behaviour. A box at the bottom says that a good practice uses both.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="40" y="40" width="340" height="270" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="210" y="80" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#02375B">Verification</text>
+  <text x="210" y="110" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Can I trust this credential now?</text>
+  <text x="70" y="160" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Signature matches the content</text>
+  <text x="70" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Issuer key can be found</text>
+  <text x="70" y="230" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Dates are inside validity</text>
+  <text x="70" y="265" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Status is not revoked</text>
+  <rect x="420" y="40" width="340" height="270" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="590" y="80" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#02375B">Conformance</text>
+  <text x="590" y="110" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Does it follow the specification?</text>
+  <text x="450" y="160" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Required fields are present</text>
+  <text x="450" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Types and context are correct</text>
+  <text x="450" y="230" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Tool behaviour matches tests</text>
+  <text x="450" y="265" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Certification scope is stated</text>
+  <rect x="160" y="350" width="480" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Good practice: use both views</text>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Private key signs, public key verifies</title>
+  <desc>The issuer holds a private key kept secret and uses it to sign the credential. The signed credential travels to the verifier. The verifier retrieves the issuer's public key from a published location and uses it to check the signature. A label shows that the private key never leaves the issuer.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="40" y="60" width="200" height="140" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="140" y="100" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#02375B">Issuer</text>
+  <text x="140" y="135" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Private key</text>
+  <text x="140" y="160" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">(kept secret)</text>
+  <rect x="300" y="100" width="200" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Signed credential</text>
+  <rect x="560" y="60" width="200" height="140" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="660" y="100" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#02375B">Verifier</text>
+  <text x="660" y="135" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Public key</text>
+  <text x="660" y="160" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">(checks signature)</text>
+  <path d="M240 130 L296 130" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M286 124 L298 130 L286 136" stroke="#02375B" stroke-width="2" fill="none"/>
+  <text x="268" y="118" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">signs</text>
+  <path d="M500 130 L556 130" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M546 124 L558 130 L546 136" stroke="#02375B" stroke-width="2" fill="none"/>
+  <text x="528" y="118" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">sent</text>
+  <rect x="300" y="280" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="310" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Published public key</text>
+  <text x="400" y="332" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">(open location)</text>
+  <path d="M140 200 L140 315 L296 315" stroke="#02375B" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+  <text x="150" y="260" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">publishes public key only</text>
+  <path d="M500 315 L660 315 L660 204" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M654 214 L660 202 L666 214" stroke="#02375B" stroke-width="2" fill="none"/>
+  <text x="520" y="400" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">The private key never leaves the issuer.</text>
+</svg>

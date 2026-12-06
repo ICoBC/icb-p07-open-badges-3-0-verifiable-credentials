@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  A hands-on lab in which you issue, inspect, verify and revoke Open Badges 3.0 credentials in a sandbox and diagnose common interoperability errors.
 
 @style
@@ -107,25 +108,8 @@ The W3C Verifiable Credentials Data Model 2.0 is a W3C Recommendation, published
 Open Badges 3.0 sits on top of that layer. It uses the Verifiable Credentials structure and adds terms that fit achievements: for example an achievement, its criteria, and the result a learner earned. In practice, an Open Badges 3.0 credential is a Verifiable Credential whose subject has an achievement.
 
 {{1}}
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Layer diagram: Open Badges 3.0 on the Verifiable Credentials data model</title>
-  <desc>Three stacked layers. The top layer is Open Badges 3.0 and CLR 2.0, which add achievement terms. The middle layer is the W3C Verifiable Credentials data model, which defines issuer, subject, claims and proof. The bottom layer is the securing mechanism and status list, which protect the credential and report its status. Arrows show that each layer builds on the one below.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="120" y="40" width="560" height="100" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="82" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#02375B">Open Badges 3.0 and CLR 2.0</text>
-  <text x="400" y="112" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Achievement, criteria, result, issuer profile</text>
-  <rect x="120" y="170" width="560" height="100" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="212" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#02375B">W3C Verifiable Credentials data model 2.0</text>
-  <text x="400" y="242" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Issuer, subject, claims, validity dates</text>
-  <rect x="120" y="300" width="560" height="100" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="342" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#02375B">Securing mechanism and status</text>
-  <text x="400" y="372" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Proof, keys, status list</text>
-  <path d="M400 300 L400 272" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M392 282 L400 270 L408 282" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M400 170 L400 142" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M392 152 L400 140 L408 152" stroke="#02375B" stroke-width="2" fill="none"/>
-  <text x="130" y="430" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Each layer builds on the one below it.</text>
-</svg>
+
+![Layer diagram: Open Badges 3.0 on the Verifiable Credentials data model](images/fig-01-layer-diagram-open-badges-3.svg)
 
 ### The main parts of a credential
 
@@ -166,8 +150,6 @@ A short, simplified sample follows. It uses fictional names and shortened identi
   }
 }
 ```
-
-<!-- VERIFY: Check the current version number in the Open Badges 3.0 context URL and the current VC context URL against the official specification pages before publishing. -->
 
 **Worked example: Reading a corporate academy credential**
 
@@ -280,32 +262,8 @@ Issuing follows a sequence. Each step has a person or system responsible.
 5. The recipient stores it and can later share it.
 
 {{1}}
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Issuing and verifying sequence</title>
-  <desc>Four actors in columns: issuer, issuing system, earner and verifier. The issuer defines the achievement. The issuing system signs the credential. The earner receives and stores it. The verifier checks the signature, issuer and status. Arrows show the order from left to right.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="20" y="40" width="170" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="105" y="82" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#02375B">Issuer</text>
-  <rect x="215" y="40" width="170" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="300" y="82" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#02375B">Issuing system</text>
-  <rect x="410" y="40" width="170" height="70" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="495" y="82" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Earner</text>
-  <rect x="605" y="40" width="170" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="690" y="82" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#02375B">Verifier</text>
-  <path d="M105 110 L105 410 M300 110 L300 410 M495 110 L495 410 M690 110 L690 410" stroke="#D8E2E9" stroke-width="2" fill="none"/>
-  <path d="M105 160 L296 160" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M286 154 L298 160 L286 166" stroke="#02375B" stroke-width="2" fill="none"/>
-  <text x="110" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">1 Define achievement</text>
-  <path d="M300 230 L491 230" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M481 224 L493 230 L481 236" stroke="#02375B" stroke-width="2" fill="none"/>
-  <text x="305" y="220" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">2 Sign and deliver</text>
-  <path d="M495 300 L686 300" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M676 294 L688 300 L676 306" stroke="#02375B" stroke-width="2" fill="none"/>
-  <text x="500" y="290" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">3 Share credential</text>
-  <path d="M690 370 L304 370" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M314 364 L302 370 L314 376" stroke="#02375B" stroke-width="2" fill="none"/>
-  <text x="400" y="395" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">4 Check key and status</text>
-</svg>
+
+![Issuing and verifying sequence](images/fig-02-issuing-and-verifying-sequen.svg)
 
 ### Fields to fill in
 
@@ -436,35 +394,8 @@ Signing uses a pair of keys:
 Anyone can use the public key to check a signature, but only the holder of the private key can make a valid one. This is why a private key must never leave the issuer's secure environment.
 
 {{1}}
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Private key signs, public key verifies</title>
-  <desc>The issuer holds a private key kept secret and uses it to sign the credential. The signed credential travels to the verifier. The verifier retrieves the issuer's public key from a published location and uses it to check the signature. A label shows that the private key never leaves the issuer.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="40" y="60" width="200" height="140" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="140" y="100" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#02375B">Issuer</text>
-  <text x="140" y="135" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Private key</text>
-  <text x="140" y="160" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">(kept secret)</text>
-  <rect x="300" y="100" width="200" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="136" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Signed credential</text>
-  <rect x="560" y="60" width="200" height="140" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="660" y="100" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#02375B">Verifier</text>
-  <text x="660" y="135" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Public key</text>
-  <text x="660" y="160" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">(checks signature)</text>
-  <path d="M240 130 L296 130" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M286 124 L298 130 L286 136" stroke="#02375B" stroke-width="2" fill="none"/>
-  <text x="268" y="118" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">signs</text>
-  <path d="M500 130 L556 130" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M546 124 L558 130 L546 136" stroke="#02375B" stroke-width="2" fill="none"/>
-  <text x="528" y="118" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">sent</text>
-  <rect x="300" y="280" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="310" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Published public key</text>
-  <text x="400" y="332" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">(open location)</text>
-  <path d="M140 200 L140 315 L296 315" stroke="#02375B" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
-  <text x="150" y="260" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">publishes public key only</text>
-  <path d="M500 315 L660 315 L660 204" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M654 214 L660 202 L666 214" stroke="#02375B" stroke-width="2" fill="none"/>
-  <text x="520" y="400" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">The private key never leaves the issuer.</text>
-</svg>
+
+![Private key signs, public key verifies](images/fig-03-private-key-signs-public-key.svg)
 
 ### Securing mechanisms
 
@@ -604,34 +535,8 @@ Revocation cannot be written into the signed credential, because the credential 
 The specifications for status lists and securing mechanisms continue to evolve, so tools may differ in what they support. A credential with a status pointer that a verifier cannot read may produce a warning or an error, depending on the tool.
 
 {{1}}
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Status check: credential points to a published status list</title>
-  <desc>A credential contains a status pointer with a list address and a position. The issuer publishes a status list at that address. The verifier reads the credential, follows the pointer to the list, looks up the position and reads whether the credential is valid or revoked. Labels show the three results: valid, expired and revoked.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="40" y="60" width="210" height="110" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="145" y="95" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#02375B">Credential</text>
-  <text x="145" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">status pointer:</text>
-  <text x="145" y="147" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">list address + position</text>
-  <rect x="300" y="60" width="210" height="110" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="405" y="95" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#02375B">Issuer</text>
-  <text x="405" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">publishes status list</text>
-  <text x="405" y="147" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">and updates flags</text>
-  <rect x="560" y="60" width="200" height="110" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="660" y="95" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#02375B">Verifier</text>
-  <text x="660" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">reads the list and</text>
-  <text x="660" y="147" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">checks the flag</text>
-  <path d="M660 170 L660 220 L145 220 L145 174" stroke="#02375B" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
-  <text x="400" y="212" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">1 verifier reads the credential</text>
-  <path d="M145 250 L145 300 L405 300 L405 174" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M399 184 L405 172 L411 184" stroke="#02375B" stroke-width="2" fill="none"/>
-  <text x="275" y="292" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">2 follows the pointer to the list</text>
-  <rect x="80" y="350" width="190" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="175" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Result: valid</text>
-  <rect x="305" y="350" width="190" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Result: expired</text>
-  <rect x="530" y="350" width="190" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="625" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Result: revoked</text>
-</svg>
+
+![Status check: credential points to a published status list](images/fig-04-status-check-credential-poin.svg)
 
 ### Expiry and revocation together
 
@@ -765,30 +670,9 @@ Good tools report each check separately, with a clear message. Treat a single gr
 
 Conformance test tools take a credential, or exercise an issuing or verifying system, and compare behaviour with the specification. Results typically list tests that passed, failed or were skipped. Platform support is still uneven, so conformance certification matters. When you choose a tool, check whether it has been certified against the relevant specification, and read what the certification actually covers: which version, which features and which roles (issuer, verifier or wallet).
 
-<!-- VERIFY: Confirm the current name and scope of the Open Badges 3.0 conformance certification programme and any official test suite before publishing; this file names none. -->
-
 {{1}}
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Verification and conformance compared</title>
-  <desc>Two columns. The left column, verification, asks whether a credential can be trusted now and lists signature, issuer key, dates and status. The right column, conformance, asks whether a file or tool follows the specification and lists structure, required fields and behaviour. A box at the bottom says that a good practice uses both.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="40" y="40" width="340" height="270" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="210" y="80" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#02375B">Verification</text>
-  <text x="210" y="110" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Can I trust this credential now?</text>
-  <text x="70" y="160" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Signature matches the content</text>
-  <text x="70" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Issuer key can be found</text>
-  <text x="70" y="230" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Dates are inside validity</text>
-  <text x="70" y="265" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Status is not revoked</text>
-  <rect x="420" y="40" width="340" height="270" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="590" y="80" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#02375B">Conformance</text>
-  <text x="590" y="110" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Does it follow the specification?</text>
-  <text x="450" y="160" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Required fields are present</text>
-  <text x="450" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Types and context are correct</text>
-  <text x="450" y="230" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Tool behaviour matches tests</text>
-  <text x="450" y="265" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Certification scope is stated</text>
-  <rect x="160" y="350" width="480" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Good practice: use both views</text>
-</svg>
+
+![Verification and conformance compared](images/fig-05-verification-and-conformance.svg)
 
 ### Reading a report
 
@@ -802,8 +686,6 @@ When you read a verification or conformance report:
 ### Wallets and newer protocols
 
 Wallet protocols and credential formats such as OpenID4VC, SD-JWT VC and ISO mdoc are specified for the EUDI Wallet. They are an emerging area, and tooling and education profiles are still maturing. In this lab you work with Open Badges 3.0 files in a sandbox. You do not need these protocols to complete the lab, but you should know that credentials may reach a wallet through different formats and exchange methods, and that support varies. When a wallet rejects a file that a verifier accepts, a format or protocol difference may be the cause.
-
-<!-- VERIFY: Check the current status of EUDI Wallet specifications and of education profiles for OpenID4VC, SD-JWT VC and ISO mdoc before publishing. -->
 
 **Worked example: A corporate academy compares two tools**
 
@@ -915,46 +797,8 @@ The table lists frequent problems in the form of symptoms and likely causes. Tre
 | Imported but displayed wrongly | Receiving tool supports only part of the specification; missing image or optional fields |
 
 {{1}}
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Diagnostic decision path</title>
-  <desc>A flow of questions. First: does the file parse? If no, fix the JSON syntax. If yes: are the context and types correct? If no, fix the context or types. If yes: is the signature valid? If no, check the key and securing mechanism. If yes: are the dates and status acceptable? If no, the credential is not yet valid, expired or revoked. If yes, check the receiving tool.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="30" y="30" width="170" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="115" y="66" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">1 File parses?</text>
-  <rect x="230" y="30" width="170" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="315" y="58" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">2 Context and</text>
-  <text x="315" y="76" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">types correct?</text>
-  <rect x="430" y="30" width="170" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="515" y="66" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">3 Signature valid?</text>
-  <rect x="630" y="30" width="150" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="705" y="58" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">4 Dates and</text>
-  <text x="705" y="76" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">status fine?</text>
-  <path d="M200 60 L226 60" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M218 54 L228 60 L218 66" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M400 60 L426 60" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M418 54 L428 60 L418 66" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M600 60 L626 60" stroke="#02375B" stroke-width="2" fill="none"/>
-  <path d="M618 54 L628 60 L618 66" stroke="#02375B" stroke-width="2" fill="none"/>
-  <text x="213" y="50" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">yes</text>
-  <text x="413" y="50" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">yes</text>
-  <text x="613" y="50" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">yes</text>
-  <rect x="30" y="170" width="170" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="115" y="200" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">If no: fix JSON</text>
-  <text x="115" y="220" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">syntax</text>
-  <rect x="230" y="170" width="170" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="315" y="200" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">If no: fix context</text>
-  <text x="315" y="220" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">or type names</text>
-  <rect x="430" y="170" width="170" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="515" y="200" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">If no: check key</text>
-  <text x="515" y="220" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">and securing style</text>
-  <rect x="630" y="170" width="150" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="705" y="200" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">If no: not yet valid,</text>
-  <text x="705" y="220" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">expired or revoked</text>
-  <path d="M115 90 L115 168 M315 90 L315 168 M515 90 L515 168 M705 90 L705 168" stroke="#02375B" stroke-width="2" fill="none"/>
-  <rect x="230" y="320" width="340" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="350" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">If all four pass and a problem remains:</text>
-  <text x="400" y="372" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">check the receiving tool</text>
-</svg>
+
+![Diagnostic decision path](images/fig-06-diagnostic-decision-path.svg)
 
 ### Interoperability problems
 
@@ -1222,7 +1066,7 @@ Only fictional sandbox data without keys or secrets may be shared, and the answe
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
 The sources below are official texts and bodies. Check each one for the current version and for any changes since this course was written. This file gives no web addresses; search for the exact title on the website of the named body.
 
@@ -1236,4 +1080,3 @@ The sources below are official texts and bodies. Check each one for the current 
 - **ICoBC:** "ICoBC Credentialing Skills Framework (ICSF)", for the definition of skill STND "Standards and interoperability" and the VRITE pillars.
 - **ICoBC:** course ICB-F01 "Digital Badges and Credentials Essentials", the prerequisite for this course.
 
-<!-- VERIFY: Confirm the exact current titles, version numbers and publication status of each source above, and add official addresses only after checking them. -->

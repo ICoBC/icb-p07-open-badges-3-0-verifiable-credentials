@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Layer diagram: Open Badges 3.0 on the Verifiable Credentials data model</title>
+  <desc>Three stacked layers. The top layer is Open Badges 3.0 and CLR 2.0, which add achievement terms. The middle layer is the W3C Verifiable Credentials data model, which defines issuer, subject, claims and proof. The bottom layer is the securing mechanism and status list, which protect the credential and report its status. Arrows show that each layer builds on the one below.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="120" y="40" width="560" height="100" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="82" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#02375B">Open Badges 3.0 and CLR 2.0</text>
+  <text x="400" y="112" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Achievement, criteria, result, issuer profile</text>
+  <rect x="120" y="170" width="560" height="100" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="212" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#02375B">W3C Verifiable Credentials data model 2.0</text>
+  <text x="400" y="242" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Issuer, subject, claims, validity dates</text>
+  <rect x="120" y="300" width="560" height="100" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="342" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#02375B">Securing mechanism and status</text>
+  <text x="400" y="372" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Proof, keys, status list</text>
+  <path d="M400 300 L400 272" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M392 282 L400 270 L408 282" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M400 170 L400 142" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M392 152 L400 140 L408 152" stroke="#02375B" stroke-width="2" fill="none"/>
+  <text x="130" y="430" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Each layer builds on the one below it.</text>
+</svg>

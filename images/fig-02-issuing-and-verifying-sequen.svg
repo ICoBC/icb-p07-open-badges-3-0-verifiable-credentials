@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Issuing and verifying sequence</title>
+  <desc>Four actors in columns: issuer, issuing system, earner and verifier. The issuer defines the achievement. The issuing system signs the credential. The earner receives and stores it. The verifier checks the signature, issuer and status. Arrows show the order from left to right.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="20" y="40" width="170" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="105" y="82" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#02375B">Issuer</text>
+  <rect x="215" y="40" width="170" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="300" y="82" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#02375B">Issuing system</text>
+  <rect x="410" y="40" width="170" height="70" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="495" y="82" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Earner</text>
+  <rect x="605" y="40" width="170" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="690" y="82" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#02375B">Verifier</text>
+  <path d="M105 110 L105 410 M300 110 L300 410 M495 110 L495 410 M690 110 L690 410" stroke="#D8E2E9" stroke-width="2" fill="none"/>
+  <path d="M105 160 L296 160" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M286 154 L298 160 L286 166" stroke="#02375B" stroke-width="2" fill="none"/>
+  <text x="110" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">1 Define achievement</text>
+  <path d="M300 230 L491 230" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M481 224 L493 230 L481 236" stroke="#02375B" stroke-width="2" fill="none"/>
+  <text x="305" y="220" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">2 Sign and deliver</text>
+  <path d="M495 300 L686 300" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M676 294 L688 300 L676 306" stroke="#02375B" stroke-width="2" fill="none"/>
+  <text x="500" y="290" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">3 Share credential</text>
+  <path d="M690 370 L304 370" stroke="#02375B" stroke-width="2" fill="none"/>
+  <path d="M314 364 L302 370 L314 376" stroke="#02375B" stroke-width="2" fill="none"/>
+  <text x="400" y="395" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">4 Check key and status</text>
+</svg>
